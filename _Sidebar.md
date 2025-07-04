@@ -1,1 +1,1 @@
-Templates
+Templates can be found [here](https://github.com/C-Corgi/MarineNexus-Docs/tree/main/Templates).
