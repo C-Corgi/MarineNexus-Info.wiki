@@ -1,9 +1,17 @@
-# Blocks
+## Blocks
 
 <details>
 
-<summary>## Cube</summary>
+<summary>Resizable Cube</summary>
 
-### You can add a header
+### Details
+Details Here
+
+***
+
+### Exposed Modding Tools
+Exposed Modding Info Here
+
+***
 
 </details>
